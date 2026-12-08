@@ -92,6 +92,12 @@
     <priority>0.8</priority>
   </url>
 
+    <url>
+    <loc>https://neccoinferno.github.io/webinferno/entrasalti/nueve.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+
   <url>
     <loc>https://neccoinferno.github.io/webinferno/entradas/infinita.html</loc>
     <lastmod>2026-08-16</lastmod>
@@ -128,15 +134,21 @@
     <priority>0.8</priority>
   </url>
 
-    <url>
+  <url>
     <loc>https://neccoinferno.github.io/webinferno/entradas/scopaesthesia.html</loc>
     <lastmod>2026-11-3</lastmod>
     <priority>0.8</priority>
   </url>
 
-      <url>
+  <url>
     <loc>https://neccoinferno.github.io/webinferno/entradas/apocalipsis.html</loc>
     <lastmod>2026-11-16</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+    <url>
+    <loc>https://neccoinferno.github.io/webinferno/entradas/she.html</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
 
