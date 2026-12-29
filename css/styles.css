@@ -96,6 +96,31 @@ h1 {
     transition: text-shadow 0.3s ease-in-out;
 }
 
+ summary {
+    font-family:  'Cinzel', 'Garamond', 'Times New Roman', serif;
+    font-size: 2em;
+    text-align: center;
+    margin-top: 20px;
+
+    list-style: none;
+    cursor: pointer;
+    
+    /* Centro en tono cálido que contrasta con el halo */
+    color: var(--rojo-neon);
+    
+    margin-bottom: 15px;
+
+    transition: text-shadow 0.3s ease-in-out;
+}
+/* Ocultar el triángulo */
+summary::-webkit-details-marker {
+    display: none;
+}
+
+summary::marker {
+    content: "";
+}
+
 h1:hover {
     /*color: #80d8ff;*/
     color: var(--azul-electrico); 
